@@ -1,0 +1,27 @@
+team: 76ers
+city: "phil"
+year_founded: 1946
+iscurrentchampion: false
+
+description: >
+  fhwapudfsoeefaw9ihuppppeeisdfhaihfawiphgfpawihfipawhfiaohfiwaopfhpaeighaiowfh
+
+famous_playeres: 
+  - Joel embiid
+  - tyrese maxeey
+
+famous_players2: ["joel embiid","vj"]
+
+
+managemement_staff: 
+  coach: "doc rivers"
+  star_player: "joel embiid"
+
+
+#list of objects
+
+famous_playeres: 
+  - name: Joel embiid
+    number: 80
+  - name: tyrese maxeey
+    number: 78
